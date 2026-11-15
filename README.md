@@ -15,6 +15,7 @@
 - [ ] [Rustlings](https://github.com/rust-lang/rustlings)
 - [ ] [Practice Rust](https://www.rustfinity.com/practice/rust/challenges)
 - [ ] [Rust by Example](https://doc.rust-lang.org/rust-by-example/)
+- [ ] AIにチュートリアルを作らせる。必ず自分でコードを書く仕組みに
 
 ## Phase 3: コードリーディング
 
